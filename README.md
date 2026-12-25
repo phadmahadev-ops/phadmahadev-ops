@@ -1,16 +1,19 @@
-## Hi there 👋
+# Mahadev Phad
 
-<!--
-**phadmahadev-ops/phadmahadev-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Broadcast support | Live telecast | Adobe & technical support
 
-Here are some ideas to get you started:
+I have worked in broadcast support at Zee TV since 2010, supporting daily live shows for Zee TV and Zee Marathi, including cut-to-cut uplink and telecast support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Since 2024, my work also includes Adobe and technical support.
+
+## Interests
+
+I am interested in AI and have followed the stock market since 2018.
+
+## Projects & website
+
+[Monetry](https://monetry.in) - stock market tools
+
+[Monetery Terminal](https://github.com/phadmahadev-ops/monetery-terminal) - market dashboard
+
+[Mahadev Levels Pro](https://github.com/phadmahadev-ops/mahadev-levels-pro) - TradingView indicator
